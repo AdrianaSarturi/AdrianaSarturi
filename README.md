@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olá! 👋
 
-<!--
-**AdrianaSarturi/AdrianaSarturi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou graduanda em Engenharia de Software e utilizo este GitHub para organizar meus projetos e estudos acadêmicos.
 
-Here are some ideas to get you started:
+## 📚 Atualmente estudando
+- Algoritmos
+- Estrutura de Dados
+- Desenvolvimento de Software
+- Análise de Dados
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Tecnologias
+- C
+- SQL
+- Python
+
+## 🎯 Objetivo
+Acompanhar minha evolução e organizar meus projetos da faculdade.
+
+## 🔗 Contato
+- LinkedIn: https://www.linkedin.com/in/adriana-sarturi
